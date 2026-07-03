@@ -1,0 +1,24 @@
+MODELO DE DATOS BÁSICO - PLATAFORMA COMUNITARIA
+
+Entidad: Causa
+
+Campos principales:
+- id: Identificador único de la causa (número entero / auto-incremental).
+- titulo: Nombre corto o título descriptivo de la causa social o comunitaria.
+- descripcion: Detalle completo de la problemática y los objetivos de la causa.
+- fecha_creacion: Fecha y hora automática en la que se registra la causa en el sistema.
+
+Propósito:
+Almacenar de forma estructurada todas las iniciativas, proyectos o problemáticas comunitarias reportadas por la ciudadanía que serán visibles en la plataforma web.
+
+
+Entidad: Apoyo
+
+Campos principales:
+- id: Identificador único del registro de apoyo.
+- causa_id: Relación o llave foránea que conecta directamente con el id de la Causa apoyada.
+- usuario_simulado: Un alias o identificador anónimo del participante (por ejemplo, "usuario_45").
+- fecha_apoyo: Fecha en la que el usuario interactuó y respaldó la iniciativa.
+
+Propósito:
+Registrar de manera segura las firmas o respaldos digitales que recibe cada causa comunitaria, permitiendo medir y hacer seguimiento en tiempo real al nivel de participación sin exponer datos reales de las personas.

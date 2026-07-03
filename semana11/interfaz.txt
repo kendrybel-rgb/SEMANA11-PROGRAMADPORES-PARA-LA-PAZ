@@ -1,0 +1,13 @@
+DISEÑO DE INTERFAZ BÁSICA Y MOCKUP CONCEPTUAL
+
+1. Formulario para crear una causa:
+Una sección limpia en la parte superior o lateral que contiene dos campos de texto ("Título de la causa" y "Descripción de la iniciativa") junto a un botón visible de color sólido que dice "Publicar Causa". Al hacer clic, envía los datos de forma segura al backend para almacenarlos en la base de datos simulada.
+
+2. Vista de causas disponibles:
+El cuerpo principal de la plataforma muestra una lista vertical u organización en tarjetas sencillas. Cada tarjeta renderiza el título en negrita, la fecha de creación y un párrafo corto con la descripción detallada de la propuesta ciudadana.
+
+3. Botón para apoyar una causa y contador de apoyos:
+Al pie de cada tarjeta de causa, se ubica un botón interactivo con el icono de un pulgar hacia arriba o un corazón que dice "Apoyar esta causa". Justo al lado del botón, se incluye una etiqueta numérica clara que actúa como el contador de apoyos en tiempo real (ejemplo: "34 personas apoyan esta causa").
+
+4. Criterios de diseño y privacidad:
+La interfaz está optimizada para ser clara y accesible para toda la comunidad. No despliega listas con los nombres completos o identificaciones de los ciudadanos que apoyaron, resguardando la privacidad de las interacciones en todo momento.
